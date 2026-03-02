@@ -1,0 +1,32 @@
+{
+  "name": "atividadeavaliativa_ppi02",
+  "version": "1.0.0",
+  "description": "Atividade Avaliativa 2 da matéria Programação para Internet, processando requisições POST através de um formulário HTML",
+  "keywords": [
+    "http",
+    "nodejs",
+    "express",
+    "html",
+    "post",
+    "javascript"
+  ],
+  "homepage": "https://github.com/Dimitri-Stocker/atividadeAvaliativa_PPI02#readme",
+  "bugs": {
+    "url": "https://github.com/Dimitri-Stocker/atividadeAvaliativa_PPI02/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Dimitri-Stocker/atividadeAvaliativa_PPI02.git"
+  },
+  "license": "ISC",
+  "author": "Dimitri Stocker",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
